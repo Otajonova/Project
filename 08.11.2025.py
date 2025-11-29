@@ -131,21 +131,7 @@
 # result10 = len(cities) == 0
 # print("10-vazifani natijasi: ", result10)
 
-# 4 - masala
 
-# books = {"Alximik": "Paulo Koelyo", "Shaytanat": "Tohir Malik", "1984": "George Orwell"}
-#
-# books[("O‘tkan kunlar", "Abdulla Qodiriy")]
-# result1 = books
-# print(books)
-#
-# books["Alximik" "Paulo Coelho"]
-# result2 = books
-# print("2 - vazifani natijasi:" , result2)
-#
-# del books["1984"]
-# result3 = books
-# print("3 - vazifani natijasi:" , result3)
 
 
 
